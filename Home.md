@@ -63,13 +63,9 @@
 
 Tag: `{#code}`
 
-_Image from [FLOZz' MISC](https://misc.flogisoft.com/bash/tip_colors_and_formatting) website_
-
 ##### Background
 
 Tag: `{%code}`
-
-_Image from [FLOZz' MISC](https://misc.flogisoft.com/bash/tip_colors_and_formatting) website_
 
 #### 24-bit Colors (_TrueColor_)
 
